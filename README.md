@@ -4,6 +4,18 @@ Welcome to the One Direction AI Analyst & Lyricist project! This is a comprehens
 
 This application is designed for fans, researchers, and data enthusiasts alike, offering a unique way to interact with and understand the discography of one of a generation's most iconic bands.
 
+<p align="center">
+  <img src="images/wordcloud_onedirection.png" width="100%" alt="Word cloud of One Direction lyrics" />
+</p>
+
+| Sentiment trend over the years | Songs connected by lyrics |
+|---|---|
+| ![Sentiment trend](images/sentiment_trend_over_the_years.png) | ![Lyrics network](images/lyrics_network_analysis.png) |
+| **Topics across the years** | **Emotions per song** |
+| ![Topic evolution](images/topic_evolution_over_years.png) | ![Emotion scores](images/emotion_scores_boxplot.png) |
+
+> ⭐ If you are a Directioner or into NLP, a star on this repo helps other fans find it.
+
 ---
 
 ## ✨ Features
@@ -46,8 +58,8 @@ Follow these instructions to get the project up and running on your local machin
 
 1.  **Clone the Repository (Optional):**
     ```bash
-    git clone <repository-url>
-    cd <repository-directory>
+    git clone https://github.com/Rizky28eka/One-Direction-AI-Analyst-Lyricist.git
+    cd One-Direction-AI-Analyst-Lyricist
     ```
 
 2.  **Create and Activate a Virtual Environment:**
